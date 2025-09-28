@@ -1,0 +1,62 @@
+body{
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: aliceblue;
+    color: #333;
+    text-align:center ;
+    line-height: 1.6;
+}
+header{
+    background-color: #3183e7;
+    color: white;
+    padding: 40px 20px;
+}
+header h1{
+    margin: 0;
+    font-size: 2.5rem;
+}
+header p{
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+section{
+    padding: 40px 20px;
+    margin: 20px auto;
+     border-radius: 10px;
+    max-width: 800px;
+}
+h2 {
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+.About {
+    background: rgb(245, 178, 178);
+    box-shadow: 0 2px 6px rgba(0,0,0, 0.1);
+}
+
+.education {
+    background: #edd58e; 
+}
+.skills{
+    background: rgb(138, 127, 127) ;
+    
+}
+.contact {
+    background: #a7f5cd;
+}
+.card {
+    background: white;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 5px;
+    max-width: 600px;
+    box-shadow: 0 2px 4px rgba(0,0,0, 0.1);
+}
+
+footer{
+    background-color: #162b45;
+    color: white;
+    padding: 15px 20px;
+    font-size: 0.9rem;
+}
